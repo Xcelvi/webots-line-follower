@@ -1,0 +1,45 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "../protos/TrackOne.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.12680521612288698 -0.04443676090011412 -0.9909317895015447 3.81002529519024
+  position 1.568596133841015 -1.0270318959962281 0.46726609958754867
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 2 2
+  floorAppearance NULL
+}
+TrackOne {
+  translation 0 0 -0.0061
+  rotation 1 0 0 1.5708
+}
+E-puck {
+  translation 0.260852 0.01654 -0.000501695
+  rotation 0.0003175932023424673 -0.008900446711870095 0.999960339804978 0.06873666587924414
+  controller "my_controller_line_follower"
+  groundSensorsSlot [
+    DistanceSensor {
+      translation 0 0.02 0.02
+      rotation 0 1 0 1.5708
+      name "ir1"
+      type "infra-red"
+    }
+    DistanceSensor {
+      translation 0 -0.01 0.02
+      rotation 0 1 0 1.5708
+      name "ir0"
+      type "infra-red"
+    }
+  ]
+}
